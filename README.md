@@ -8,15 +8,13 @@ Add project videos here, near the top of the README, so they appear on the GitHu
 
 Example with a local GIF stored in the repository:
 
-```markdown
-![GAM-CBF SimpleDrone demo](assets/videos/simpledrone_demo.gif)
-```
 
-Example with an external video link:
+### GAM-CBF UAV demos
 
-```markdown
-[Watch the GAM-CBF demo video](https://your-video-link)
-```
+[▶ Watch UAV demo 1](./4drone-2.mp4)
+
+[▶ Watch UAV demo 2](./4drone.mp4)
+
 
 Recommended location:
 
@@ -42,9 +40,6 @@ The repository includes the following algorithms and baselines:
 - `nominal`: Nominal controller without learned safety correction.
 
 
-![GAM-CBF UAV demo](4drone-2.mp4)
-
-![GAM-CBF UAV demo](4drone.mp4)
 
 ## Environments
 
