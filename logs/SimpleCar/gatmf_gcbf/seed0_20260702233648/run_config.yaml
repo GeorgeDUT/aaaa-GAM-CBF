@@ -1,0 +1,27 @@
+algo: gatmf_gcbf
+env: SimpleCar
+num_agents: 32
+steps: 50000
+batch_size: 512
+seed: 0
+device: cpu
+env_params:
+  m: 1.0
+  comm_radius: 1.0
+  car_radius: 0.05
+  dist2goal: 0.04
+  speed_limit: 0.8
+  max_distance: 4.0
+  area_size: 4.0
+  num_obs: 0
+max_episode_steps: 500
+density: 2.0
+hyper_params:
+  alpha: 1.0
+  eps: 0.02
+  inner_iter: 10
+  loss_action_coef: 0.001
+  loss_unsafe_coef: 1.0
+  loss_safe_coef: 1.0
+  loss_h_dot_coef: 0.2
+checkpoint_dir: ./logs\SimpleCar\gatmf_gcbf\seed0_20260702233648\models

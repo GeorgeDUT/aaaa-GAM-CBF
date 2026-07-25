@@ -16,13 +16,6 @@ Example with a local GIF stored in the repository:
 [▶ Watch UAV demo 2](./4drone.mp4)
 
 
-Recommended location:
-
-```text
-assets/videos/
-```
-
-For GitHub README pages, short GIFs are usually the easiest option. If the video is large, upload it to a project website, YouTube, Bilibili, Google Drive, or GitHub release assets, and place the link in this section.
 
 ## Methods
 
